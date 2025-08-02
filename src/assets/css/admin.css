@@ -1,0 +1,60 @@
+/* Estilos para la página de administración */
+.wc-settings-sub-title h3 {
+    font-size: 18px;
+    padding: 9px 0;
+    margin: 0;
+    line-height: 1.4;
+}
+
+#woocommerce_offline_mejorado_whatsapp_message {
+    font-family: monospace;
+    white-space: pre-wrap;
+}
+
+.offline-mejorado-test-message {
+    margin: 15px 0;
+}
+
+#offline-mejorado-message-preview {
+    font-family: monospace;
+    white-space: pre-wrap;
+    background: #f5f5f5;
+    padding: 15px;
+    border-radius: 4px;
+    border-left: 4px solid #2196F3;
+    overflow-x: auto;
+}
+
+.wc-offline-mejorado-button {
+    display: inline-flex;
+    align-items: center;
+    background-color: #25D366 !important;
+    color: white !important;
+    padding: 12px 20px !important;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+    border: none !important;
+    transition: all 0.3s ease;
+}
+
+.wc-offline-mejorado-button:hover {
+    background-color: #128C7E !important;
+    color: white !important;
+}
+
+.wc-offline-mejorado-button img {
+    width: 24px;
+    height: 24px;
+    margin-right: 8px;
+}
+
+.offline-mejorado-info pre {
+    white-space: pre-wrap;
+    background: #f5f5f5;
+    padding: 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    margin-top: 10px;
+}
